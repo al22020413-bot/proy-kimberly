@@ -1,1 +1,2 @@
 este es mi primer archivo en mi proyecto de practica
+HOLA PRIMER ARCHIVO
